@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { Ticket, Loader2, Lock, Mail } from "lucide-react";
+import { InstallPwaButton } from "@/presentation/components/InstallPwaButton";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -44,7 +45,7 @@ export default function LoginPage() {
             <Ticket className="h-7 w-7" />
           </div>
           <h1 className="text-2xl font-extrabold tracking-tight text-slate-900">
-            Rifa Solidaria
+            Rifa Simple
           </h1>
           <p className="mt-1 text-sm text-slate-500">
             Inicia sesión para gestionar tus rifas y tickets
@@ -105,6 +106,8 @@ export default function LoginPage() {
             </button>
           </form>
         </div>
+
+        <InstallPwaButton />
 
         <p className="mt-5 text-center text-xs text-slate-400">
           ¿Necesitas una cuenta? Solicítala al administrador.

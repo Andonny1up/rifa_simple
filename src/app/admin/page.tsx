@@ -153,7 +153,7 @@ export default function AdminPage() {
 
   function copyCreatedCreds() {
     if (!createdCredentials) return;
-    const text = `Acceso a Rifa Solidaria\nURL: ${window.location.origin}/login\nUsuario: ${createdCredentials.email}\nContraseña: ${createdCredentials.password}`;
+    const text = `Acceso a Rifa Simple\nURL: ${window.location.origin}/login\nUsuario: ${createdCredentials.email}\nContraseña: ${createdCredentials.password}`;
     navigator.clipboard.writeText(text);
     setCopiedCreds(true);
     setTimeout(() => setCopiedCreds(false), 2000);

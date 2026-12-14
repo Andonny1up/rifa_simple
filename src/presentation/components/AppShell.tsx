@@ -34,7 +34,7 @@ export function AppShell({ user, children, title }: AppShellProps) {
               <Ticket className="h-4 w-4" />
             </span>
             <span className="text-base tracking-tight">
-              {title || "Rifa Solidaria"}
+              {title || "Rifa Simple"}
             </span>
           </Link>
 
