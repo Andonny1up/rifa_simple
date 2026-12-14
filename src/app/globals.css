@@ -11,6 +11,20 @@
   }
 }
 
+@keyframes pwa-shimmer {
+  0% {
+    transform: translateX(-120%) skewX(-20deg);
+  }
+  45%,
+  100% {
+    transform: translateX(260%) skewX(-20deg);
+  }
+}
+
+.pwa-shimmer-bar {
+  animation: pwa-shimmer 2.8s ease-in-out infinite;
+}
+
 @media print {
   @page {
     size: A4 portrait;
